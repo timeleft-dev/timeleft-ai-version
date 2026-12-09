@@ -1,15 +1,15 @@
 {
-  "sha": "76443ec5a63e24aa6b3af581f317495ed797c553",
-  "pushed_at": "2026-12-08T15:23:59.000Z",
-  "pushed_epoch": 1796743439,
+  "sha": "97609125899cfcdd591e68419b1e1c073b5ab0f2",
+  "pushed_at": "2026-12-09T10:17:30.000Z",
+  "pushed_epoch": 1796811450,
   "plugins": {
-    "timeleft-ai": "0.2.0",
+    "timeleft-ai": "0.2.1",
     "shared": "0.8.4",
     "product": "1.56.2",
     "tech": "0.120.2"
   },
   "previous": {
-    "timeleft-ai": "0.1.89",
+    "timeleft-ai": "0.2.0",
     "shared": "0.8.4",
     "product": "1.56.2",
     "tech": "0.120.2"

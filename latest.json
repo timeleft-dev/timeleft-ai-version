@@ -1,9 +1,9 @@
 {
-  "sha": "a5b0aa8ef64c0acc0f62749fcc7c2a7afc99f12f",
-  "pushed_at": "2026-12-11T17:46:41.000Z",
-  "pushed_epoch": 1797011201,
+  "sha": "3106fcab610ef5814a68a654d9e25c77851b96c8",
+  "pushed_at": "2026-12-11T18:05:49.000Z",
+  "pushed_epoch": 1797012349,
   "plugins": {
-    "timeleft-ai": "0.2.4",
+    "timeleft-ai": "0.2.5",
     "shared": "0.8.4",
     "product": "1.56.2",
     "tech": "0.120.2"
